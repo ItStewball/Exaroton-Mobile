@@ -6,13 +6,12 @@ This application was designed in the span of 2 days, with some assistance with G
 
 The goal of this project was to allow you to give a compiled version of this app to your friends for them to launch without ever needing to input or modify anything besides clicking a button
 
----
+
 ## Why is there no app to download from this page?
 Well unfortunately to upload the app here I would need to include an API key and a Server ID, both of which I would like to keep private
 
 So instead, you can follow the steps below on how to build this project yourself
 
----
 ## Getting started
 Upon opening the project you will first need to pass two essential items, an API key and a server ID
 
@@ -38,7 +37,6 @@ Once selected, copy the random selection of characters at the end of your url, t
 
 **(Just make sure you don't take and forward slashes in the url)**
 
----
 ## Importing into the project
 Once you have the 2 items copied you can now make your apikeys file and import the desired values into that file
 
@@ -52,7 +50,6 @@ This will allow you to see the file called "_apikeys.properties.default_"
 
 Once duplicated, insert your values exactly over the dummy text which is in ALL CAPS and has UNDERLINES_INSTEAD_OF_SPACES
 
----
 ## Running the project
 By this point the project should be good to go, assemble the project (CTRL + 9 in android studio) and then build the project
 
