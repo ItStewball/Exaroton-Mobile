@@ -4,6 +4,14 @@
 
 This application was designed in the span of 2 days, with some assistance with Google Antigravity (Android Studio's built-in coding agent)
 
+The goal of this project was to allow you to give a compiled version of this app to your friends for them to launch without ever needing to input or modify anything besides clicking a button
+
+---
+## Why is there no app to download from this page?
+Well unfortunately to upload the app here I would need to include an API key and a Server ID, both of which I would like to keep private
+
+So instead, you can follow the steps below on how to build this project yourself
+
 ---
 ## Getting started
 Upon opening the project you will first need to pass two essential items, an API key and a server ID
