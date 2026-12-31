@@ -1,0 +1,8 @@
+# Template file, duplicate and name "apikeys.properties" and apply your desired key/url to run app
+API_KEY = "Bearer INSERT_API_KEY_HERE"
+SERVER_ID = "INSERT_ID_HERE"
+
+# Example usage
+# API_KEY = "Bearer exa_651da65d1a65d1ca651w65d1a6cc6a51wdc16a51c651ac651ac"
+# SERVER_ID = "g984dAC6516551"
+# Size of values may change, but that should be the just of it
